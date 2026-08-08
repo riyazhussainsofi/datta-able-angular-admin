@@ -1,0 +1,232 @@
+/* ===========================================
+   Dashboard Cards
+=========================================== */
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+  background: #fff;
+  border-bottom: 1px solid #ececec;
+  font-weight: 600;
+}
+
+/* ===========================================
+   Table
+=========================================== */
+
+.table {
+  margin-bottom: 0;
+}
+
+.table thead th {
+  font-weight: 600;
+  background: #f8f9fa;
+  vertical-align: middle;
+}
+
+.table tbody td {
+  vertical-align: middle;
+}
+
+.table img {
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+}
+
+/* ===========================================
+   Buttons
+=========================================== */
+
+.btn-sm {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary,
+.btn-warning,
+.btn-danger,
+.btn-info {
+  transition: .25s ease;
+}
+
+.btn-primary:hover,
+.btn-warning:hover,
+.btn-danger:hover,
+.btn-info:hover {
+  transform: translateY(-2px);
+}
+
+/* ===========================================
+   Badges
+=========================================== */
+
+.badge {
+  padding: 8px 14px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+/* ===========================================
+   Modal
+=========================================== */
+
+.modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.modal-header {
+  background: #f8f9fa;
+  border-bottom: 1px solid #ececec;
+}
+
+.modal-footer {
+  border-top: 1px solid #ececec;
+}
+
+.modal-body img {
+  max-width: 100%;
+}
+
+/* ===========================================
+   Form
+=========================================== */
+
+.form-control,
+.form-select {
+  border-radius: 8px;
+}
+
+textarea {
+  resize: none;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+/* ===========================================
+   Spinner
+=========================================== */
+
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* ===========================================
+   Empty State
+=========================================== */
+
+.text-muted {
+  font-size: 15px;
+}
+
+/* ===========================================
+   Search Box
+=========================================== */
+
+.card-header input {
+  max-width: 280px;
+}
+
+/* ===========================================
+   Responsive
+=========================================== */
+
+@media (max-width: 768px) {
+
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 10px;
+  }
+
+  .card-header input {
+    width: 100% !important;
+    max-width: 100%;
+  }
+
+  .table-responsive {
+    overflow-x: auto;
+  }
+
+  .modal-dialog {
+    margin: 15px;
+  }
+}
+.premium-modal-overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.premium-modal-container{
+    background:#fff;
+    width:900px;
+    max-width:95%;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 15px 50px rgba(0,0,0,.25);
+}
+
+.premium-view-modal{
+    width:850px;
+}
+
+.premium-modal-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 25px;
+    border-bottom:1px solid #eee;
+}
+
+.premium-modal-body{
+    padding:25px;
+}
+
+.premium-modal-footer{
+    padding:20px 25px;
+    border-top:1px solid #eee;
+    display:flex;
+    justify-content:flex-end;
+    gap:10px;
+}
+
+.premium-close-btn{
+    border:none;
+    background:none;
+    font-size:30px;
+    cursor:pointer;
+}
+
+.premium-label{
+    font-weight:600;
+    margin-bottom:8px;
+    display:block;
+}
+
+.premium-input{
+    border-radius:10px;
+}

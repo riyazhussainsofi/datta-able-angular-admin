@@ -1,0 +1,1012 @@
+/* ===========================================================
+   PRODUCTS PAGE
+=========================================================== */
+
+:host {
+    display: block;
+    padding: 25px;
+    background: #f5f7fb;
+    min-height: 100vh;
+}
+
+/* ===========================================================
+   CARDS
+=========================================================== */
+
+.card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.08);
+}
+
+.card-body {
+    padding: 25px;
+}
+
+/* ===========================================================
+   HEADER
+=========================================================== */
+
+h3 {
+    font-weight: 700;
+    color: #222;
+}
+
+.text-muted {
+    color: #8b8b8b !important;
+}
+
+/* ===========================================================
+   SUMMARY CARDS
+=========================================================== */
+
+.row .card h2 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #0d6efd;
+}
+
+.row .card h6 {
+    color: #888;
+    margin-bottom: 10px;
+}
+
+/* ===========================================================
+   BUTTONS
+=========================================================== */
+
+.btn {
+
+    border-radius: 10px;
+
+    transition: .3s;
+
+    font-weight: 500;
+
+}
+
+.btn-dark {
+
+    background: #111;
+
+    border: none;
+
+}
+
+.btn-dark:hover {
+
+    background: #000;
+
+    transform: translateY(-2px);
+
+}
+
+.btn-primary:hover,
+.btn-danger:hover,
+.btn-secondary:hover {
+
+    transform: translateY(-2px);
+
+}
+
+/* ===========================================================
+   SEARCH BOX
+=========================================================== */
+
+.form-control {
+
+    border-radius: 12px;
+
+    border: 1px solid #e4e4e4;
+
+    box-shadow: none;
+
+    padding: 12px 16px;
+
+}
+
+.form-control:focus {
+
+    border-color: #0d6efd;
+
+    box-shadow: 0 0 0 .15rem rgba(13,110,253,.15);
+
+}
+
+/* ===========================================================
+   TABLE
+=========================================================== */
+
+.table {
+
+    margin: 0;
+
+}
+
+.table thead {
+
+    background: #f8f9fc;
+
+}
+
+.table thead th {
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    color: #555;
+
+    padding: 18px;
+
+    border: none;
+
+}
+
+.table tbody td {
+
+    padding: 18px;
+
+    vertical-align: middle;
+
+    border-top: 1px solid #f1f1f1;
+
+}
+
+.table tbody tr {
+
+    transition: .25s;
+
+}
+
+.table tbody tr:hover {
+
+    background: #fafcff;
+
+}
+
+/* ===========================================================
+   PRODUCT IMAGE
+=========================================================== */
+
+.table img {
+
+    width: 60px;
+
+    height: 60px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    border: 1px solid #ececec;
+
+}
+
+/* ===========================================================
+   BADGES
+=========================================================== */
+
+.badge {
+
+    padding: 8px 14px;
+
+    font-size: 12px;
+
+    border-radius: 50px;
+
+    font-weight: 600;
+
+}
+
+.bg-success {
+
+    background: #22c55e !important;
+
+}
+
+.bg-danger {
+
+    background: #ef4444 !important;
+
+}
+
+.bg-primary {
+
+    background: #0d6efd !important;
+
+}
+
+.bg-light {
+
+    background: #eef2ff !important;
+
+    color: #444 !important;
+
+}
+
+/* ===========================================================
+   ACTION BUTTONS
+=========================================================== */
+
+.table .btn {
+
+    width: 38px;
+
+    height: 38px;
+
+    padding: 0;
+
+    border-radius: 10px;
+
+}
+
+.table .btn i {
+
+    font-size: 15px;
+
+}
+
+/* ===========================================================
+   LOADING
+=========================================================== */
+
+.spinner-border {
+
+    width: 3rem;
+
+    height: 3rem;
+
+}
+
+/* ===========================================================
+   EMPTY STATE
+=========================================================== */
+
+.icon-package {
+
+    color: #c9c9c9;
+
+}
+
+.text-center h4 {
+
+    font-weight: 700;
+
+}
+
+/* ===========================================================
+   RESPONSIVE TABLE
+=========================================================== */
+
+.table-responsive {
+
+    overflow-x: auto;
+
+} 
+
+/* ===========================================================
+   PREMIUM MODAL OVERLAY
+=========================================================== */
+
+.premium-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .55);
+    backdrop-filter: blur(6px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1050;
+    padding: 20px;
+    animation: fadeIn .25s ease;
+}
+
+/* ===========================================================
+   MODAL CONTAINER
+=========================================================== */
+
+.premium-modal-container {
+    width: 100%;
+    max-width: 900px;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .18);
+    animation: modalUp .3s ease;
+}
+
+.premium-view-modal {
+    max-width: 950px;
+}
+
+/* ===========================================================
+   HEADER
+=========================================================== */
+
+.premium-modal-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 24px 30px;
+
+    border-bottom: 1px solid #eeeeee;
+
+    background: #ffffff;
+
+}
+
+.premium-modal-title {
+
+    margin: 0;
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    color: #222;
+
+}
+
+.premium-modal-subtitle {
+
+    margin: 6px 0 0;
+
+    color: #777;
+
+    font-size: 14px;
+
+}
+
+/* ===========================================================
+   CLOSE BUTTON
+=========================================================== */
+
+.premium-close-btn {
+
+    width: 42px;
+
+    height: 42px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #f3f4f6;
+
+    cursor: pointer;
+
+    font-size: 22px;
+
+    transition: .3s;
+
+}
+
+.premium-close-btn:hover {
+
+    background: #ef4444;
+
+    color: #fff;
+
+    transform: rotate(90deg);
+
+}
+
+/* ===========================================================
+   BODY
+=========================================================== */
+
+.premium-modal-body {
+
+    padding: 30px;
+
+    max-height: 70vh;
+
+    overflow-y: auto;
+
+}
+
+/* ===========================================================
+   LABELS
+=========================================================== */
+
+.premium-label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: 600;
+
+    color: #333;
+
+}
+
+/* ===========================================================
+   INPUTS
+=========================================================== */
+
+.premium-input {
+
+    border-radius: 12px !important;
+
+    border: 1px solid #dcdcdc !important;
+
+    padding: 12px 15px;
+
+    transition: .3s;
+
+    box-shadow: none !important;
+
+}
+
+.premium-input:focus {
+
+    border-color: #0d6efd !important;
+
+    box-shadow: 0 0 0 .15rem rgba(13,110,253,.15) !important;
+
+}
+
+/* ===========================================================
+   TEXTAREA
+=========================================================== */
+
+textarea.premium-input {
+
+    resize: none;
+
+}
+
+/* ===========================================================
+   SELECT
+=========================================================== */
+
+select.premium-input {
+
+    cursor: pointer;
+
+}
+
+/* ===========================================================
+   VALIDATION
+=========================================================== */
+
+.text-danger {
+
+    font-size: 12px;
+
+    margin-top: 5px;
+
+    display: block;
+
+}
+
+/* ===========================================================
+   IMAGE PREVIEW
+=========================================================== */
+
+.img-thumbnail {
+
+    border-radius: 16px;
+
+    border: 1px solid #e5e7eb;
+
+    padding: 6px;
+
+    background: #fff;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,.08);
+
+}
+
+.premium-modal-body img {
+
+    object-fit: cover;
+
+}
+
+/* ===========================================================
+   VIEW PRODUCT CARD
+=========================================================== */
+
+.premium-view-modal .card {
+
+    border-radius: 18px;
+
+}
+
+.premium-view-modal .card-body {
+
+    padding: 28px;
+
+}
+
+.premium-view-modal h3 {
+
+    font-weight: 700;
+
+}
+
+.premium-view-modal hr {
+
+    margin: 18px 0;
+
+}
+
+.premium-view-modal .row {
+
+    align-items: center;
+
+}
+
+/* ===========================================================
+   PRICE
+=========================================================== */
+
+.fs-4 {
+
+    font-weight: 700;
+
+    color: #16a34a;
+
+}
+
+/* ===========================================================
+   FOOTER
+=========================================================== */
+
+.premium-modal-footer {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding: 20px 30px;
+
+    border-top: 1px solid #eeeeee;
+
+    background: #fafafa;
+
+}
+
+/* ===========================================================
+   FOOTER BUTTONS
+=========================================================== */
+
+.premium-modal-footer .btn {
+
+    min-width: 120px;
+
+    border-radius: 12px;
+
+    font-weight: 600;
+
+    padding: 10px 22px;
+
+}
+
+/* ===========================================================
+   SCROLLBAR
+=========================================================== */
+
+.premium-modal-body::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+.premium-modal-body::-webkit-scrollbar-thumb {
+
+    background: #d1d5db;
+
+    border-radius: 20px;
+
+}
+
+.premium-modal-body::-webkit-scrollbar-track {
+
+    background: transparent;
+
+}
+
+/* ===========================================================
+   ANIMATIONS
+=========================================================== */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+@keyframes modalUp {
+
+    from {
+
+        transform: translateY(30px) scale(.96);
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        transform: translateY(0) scale(1);
+
+        opacity: 1;
+
+    }
+
+}
+/* ===========================================================
+   RESPONSIVE DESIGN
+=========================================================== */
+
+@media (max-width: 991px) {
+
+    :host {
+        padding: 15px;
+    }
+
+    .premium-modal-container {
+        max-width: 95%;
+    }
+
+    .premium-modal-body {
+        padding: 20px;
+    }
+
+    .premium-modal-header {
+        padding: 18px 20px;
+    }
+
+    .premium-modal-footer {
+        padding: 18px 20px;
+    }
+
+    .card-body {
+        padding: 18px;
+    }
+
+}
+
+@media (max-width:768px) {
+
+    .premium-modal-footer {
+
+        flex-direction: column;
+
+    }
+
+    .premium-modal-footer .btn {
+
+        width: 100%;
+
+    }
+
+    .premium-modal-title {
+
+        font-size: 20px;
+
+    }
+
+    .table th,
+    .table td {
+
+        white-space: nowrap;
+
+    }
+
+    .table img {
+
+        width: 50px;
+
+        height: 50px;
+
+    }
+
+}
+
+@media (max-width:576px) {
+
+    h3 {
+
+        font-size: 22px;
+
+    }
+
+    .row .card h2 {
+
+        font-size: 26px;
+
+    }
+
+    .premium-modal-body {
+
+        padding: 18px;
+
+    }
+
+}
+
+/* ===========================================================
+   TABLE POLISH
+=========================================================== */
+
+.table tbody tr {
+
+    border-bottom: 1px solid #f2f2f2;
+
+}
+
+.table tbody tr:last-child {
+
+    border-bottom: none;
+
+}
+
+.table td {
+
+    font-size: 14px;
+
+}
+
+.table h6 {
+
+    font-weight: 600;
+
+    color: #222;
+
+}
+
+.table small {
+
+    color: #999;
+
+}
+
+/* ===========================================================
+   ACTION BUTTON ANIMATIONS
+=========================================================== */
+
+.table .btn {
+
+    transition: .25s ease;
+
+}
+
+.table .btn:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 18px rgba(0,0,0,.12);
+
+}
+
+/* ===========================================================
+   IMAGE EFFECTS
+=========================================================== */
+
+.table img {
+
+    transition: .35s;
+
+}
+
+.table img:hover {
+
+    transform: scale(1.08);
+
+}
+
+/* ===========================================================
+   CARD ANIMATIONS
+=========================================================== */
+
+.card {
+
+    animation: cardFade .35s ease;
+
+}
+
+@keyframes cardFade {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(15px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+/* ===========================================================
+   INPUT HOVER
+=========================================================== */
+
+.premium-input:hover {
+
+    border-color: #bfc8d6 !important;
+
+}
+
+/* ===========================================================
+   BUTTON EFFECTS
+=========================================================== */
+
+.btn {
+
+    transition: .25s;
+
+}
+
+.btn:hover {
+
+    transform: translateY(-2px);
+
+}
+
+/* ===========================================================
+   STATUS BADGES
+=========================================================== */
+
+.badge {
+
+    letter-spacing: .3px;
+
+}
+
+.bg-success {
+
+    box-shadow: 0 4px 12px rgba(34,197,94,.25);
+
+}
+
+.bg-danger {
+
+    box-shadow: 0 4px 12px rgba(239,68,68,.25);
+
+}
+
+.bg-primary {
+
+    box-shadow: 0 4px 12px rgba(13,110,253,.25);
+
+}
+
+/* ===========================================================
+   SCROLLBAR
+=========================================================== */
+
+::-webkit-scrollbar {
+
+    width: 8px;
+
+    height: 8px;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #c9ced6;
+
+    border-radius: 20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #9aa3af;
+
+}
+
+::-webkit-scrollbar-track {
+
+    background: #f5f5f5;
+
+}
+
+/* ===========================================================
+   EMPTY STATE
+=========================================================== */
+
+.text-center i {
+
+    opacity: .35;
+
+}
+
+.text-center h4 {
+
+    margin-top: 15px;
+
+}
+
+.text-center p {
+
+    color: #888;
+
+}
+
+/* ===========================================================
+   IMAGE PREVIEW
+=========================================================== */
+
+.img-thumbnail {
+
+    transition: .35s;
+
+}
+
+.img-thumbnail:hover {
+
+    transform: scale(1.03);
+
+}
+
+/* ===========================================================
+   VIEW MODAL
+=========================================================== */
+
+.premium-view-modal .card {
+
+    transition: .3s;
+
+}
+
+.premium-view-modal .card:hover {
+
+    transform: translateY(-4px);
+
+}
+
+/* ===========================================================
+   SMOOTH TRANSITIONS
+=========================================================== */
+
+* {
+
+    transition-property:
+        background-color,
+        border-color,
+        color,
+        transform,
+        box-shadow;
+
+    transition-duration: .25s;
+
+    transition-timing-function: ease;
+
+}

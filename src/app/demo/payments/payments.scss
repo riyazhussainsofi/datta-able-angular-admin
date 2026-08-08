@@ -1,0 +1,292 @@
+.payments-wrapper {
+
+  padding: 24px;
+
+}
+
+.top-bar {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 24px;
+
+}
+
+.page-title {
+
+  font-size: 42px;
+
+  font-weight: 800;
+
+  margin-bottom: 6px;
+
+}
+
+.page-subtitle {
+
+  color: #64748b;
+
+}
+
+.add-btn {
+
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  padding: 14px 24px;
+
+  border-radius: 14px;
+
+  font-weight: 600;
+
+}
+
+.table-card {
+
+  background: white;
+
+  border-radius: 24px;
+
+  padding: 24px;
+
+  overflow-x: auto;
+
+  box-shadow:
+    0 10px 30px
+    rgba(0,0,0,0.06);
+
+}
+
+.table {
+
+  width: 100%;
+
+}
+
+.table th {
+
+  padding: 16px;
+
+  color: #64748b;
+
+  font-size: 14px;
+
+}
+
+.table td {
+
+  padding: 18px 16px;
+
+  vertical-align: middle;
+
+}
+
+.status-badge {
+
+  padding: 8px 16px;
+
+  border-radius: 999px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+}
+
+.status-badge.paid {
+
+  background:
+    rgba(34,197,94,0.1);
+
+  color: #16a34a;
+
+}
+
+.status-badge.pending {
+
+  background:
+    rgba(245,158,11,0.1);
+
+  color: #d97706;
+
+}
+
+.status-badge.failed {
+
+  background:
+    rgba(239,68,68,0.1);
+
+  color: #dc2626;
+
+}
+
+.action-btn {
+
+  border: none;
+
+  padding: 8px 14px;
+
+  border-radius: 10px;
+
+  margin-right: 8px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+}
+
+.action-btn.view {
+
+  background: #e0f2fe;
+
+  color: #0284c7;
+
+}
+
+.action-btn.edit {
+
+  background: #ede9fe;
+
+  color: #7c3aed;
+
+}
+
+.action-btn.delete {
+
+  background: #fee2e2;
+
+  color: #dc2626;
+
+}
+
+.modal-overlay {
+
+  position: fixed;
+
+  inset: 0;
+
+  background:
+    rgba(0,0,0,0.6);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  z-index: 9999;
+
+}
+
+.modal-box {
+
+  width: 100%;
+
+  max-width: 600px;
+
+  background: white;
+
+  border-radius: 24px;
+
+  padding: 30px;
+
+}
+
+.modal-header {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 24px;
+
+}
+
+.close-btn {
+
+  border: none;
+
+  background: none;
+
+  font-size: 34px;
+
+}
+
+.form-group {
+
+  margin-bottom: 20px;
+
+}
+
+.form-group label {
+
+  display: block;
+
+  margin-bottom: 10px;
+
+  font-weight: 600;
+
+}
+
+.form-group input,
+.form-group select {
+
+  width: 100%;
+
+  height: 52px;
+
+  border-radius: 14px;
+
+  border: 1px solid #cbd5e1;
+
+  padding: 0 16px;
+
+}
+
+.modal-footer {
+
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 14px;
+
+  margin-top: 20px;
+
+}
+
+.cancel-btn {
+
+  border: none;
+
+  background: #e2e8f0;
+
+  padding: 12px 24px;
+
+  border-radius: 12px;
+
+}
+
+.save-btn {
+
+  border: none;
+
+  background: #2563eb;
+
+  color: white;
+
+  padding: 12px 24px;
+
+  border-radius: 12px;
+
+}

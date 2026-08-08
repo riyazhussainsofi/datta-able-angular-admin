@@ -1,0 +1,230 @@
+
+<div class="dashboard-wrapper">
+
+  <!-- HERO -->
+
+  <div class="hero-section">
+
+    <div>
+
+      <h1 class="hero-title">
+        Welcome Back 👋
+      </h1>
+
+      <p class="hero-subtitle">
+        Manage your SuFi Creations business
+        from one premium dashboard
+      </p>
+
+    </div>
+
+    <div class="hero-badge">
+
+      SuFi Creations Admin Panel
+
+    </div>
+
+  </div>
+
+  <!-- STATS -->
+
+  <div class="stats-grid">
+
+    <div class="stats-card blue-card">
+
+      <div>
+
+        <p class="stats-label">
+          Total Products
+        </p>
+
+        <h2 class="stats-number">
+          {{ dashboardData.totalProducts }}
+        </h2>
+
+      </div>
+
+      <div class="stats-icon">
+        <i class="feather icon-package"></i>
+      </div>
+
+    </div>
+
+    <div class="stats-card green-card">
+
+      <div>
+
+        <p class="stats-label">
+          Total Orders
+        </p>
+
+        <h2 class="stats-number">
+          {{ dashboardData.totalOrders }}
+        </h2>
+
+      </div>
+
+      <div class="stats-icon">
+        <i class="feather icon-shopping-cart"></i>
+      </div>
+
+    </div>
+
+    <div class="stats-card purple-card">
+
+      <div>
+
+        <p class="stats-label">
+          Total Payments
+        </p>
+
+        <h2 class="stats-number" color="white">
+          {{ dashboardData.totalPayments }}
+        </h2>
+
+      </div>
+
+      <div class="stats-icon">
+        <i class="feather icon-credit-card"></i>
+      </div>
+
+    </div>
+
+    <div class="stats-card orange-card">
+
+      <div>
+
+        <p class="stats-label">
+          Total Reviews
+        </p>
+
+        <h2 class="stats-number">
+          {{ dashboardData.totalReviews }}
+        </h2>
+
+      </div>
+
+      <div class="stats-icon">
+        <i class="feather icon-star"></i>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SECOND ROW -->
+
+  <div class="second-grid">
+
+    <!-- REVENUE -->
+
+    <div class="revenue-card">
+
+      <div>
+
+        <p class="revenue-label">
+          Total Revenue
+        </p>
+
+        <h1 class="revenue-number" color="white">
+
+          ₹
+          {{ dashboardData.totalRevenue }}
+
+        </h1>
+
+        <p class="revenue-text">
+          Business performance overview
+        </p>
+
+      </div>
+
+      <div class="revenue-icon">
+
+        <i class="feather icon-trending-up"></i>
+
+      </div>
+
+    </div>
+
+    <!-- NOTIFICATION -->
+
+    <div class="notification-card">
+
+      <div class="notification-icon">
+
+        <i class="feather icon-bell"></i>
+
+      </div>
+
+      <h3>
+
+        Notifications
+
+      </h3>
+
+      <h1>
+
+        {{ dashboardData.totalNotifications }}
+
+      </h1>
+
+    </div>
+
+  </div>
+
+  <!-- THIRD ROW -->
+
+  <div class="status-grid">
+
+    <div class="status-card pending-card">
+
+      <div>
+
+        <p class="status-label">
+          Pending Orders
+        </p>
+
+        <h1 class="status-number">
+
+          {{ dashboardData.pendingOrders }}
+
+        </h1>
+
+      </div>
+
+      <div class="status-icon">
+
+        <i class="feather icon-clock"></i>
+
+      </div>
+
+    </div>
+
+    <div class="status-card completed-card">
+
+      <div>
+
+        <p class="status-label">
+          Completed Orders
+        </p>
+
+        <h1 class="status-number">
+
+          {{ dashboardData.completedOrders }}
+
+        </h1>
+
+      </div>
+
+      <div class="status-icon">
+
+        <i class="feather icon-check-circle"></i>
+
+      </div>
+
+    </div>
+
+  </div> 
+
+</div>
